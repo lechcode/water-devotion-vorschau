@@ -438,6 +438,13 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
 .paket ul.paket-liste li{font-size:.88rem;line-height:1.4;padding:.5rem 0}
 .angebote .paket .klein{margin-top:var(--s2)}
 @media (max-width:700px){.angebote{grid-template-columns:1fr}}
+.paket-eckdaten{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--akzent-d);line-height:1.6;margin:.5rem 0 0}
+.angebote .paket ul.paket-liste{border-top:0;margin-top:.2rem}
+.angebote .paket ul.paket-liste li{border-bottom:0;font-size:.95rem;line-height:1.5;padding:.3rem 0 .3rem 1.4rem;position:relative}
+.angebote .paket ul.paket-liste li::before{content:"";position:absolute;left:.15rem;top:.85em;width:7px;height:7px;border-radius:50%;background:var(--akzent-d);opacity:.75}
+.preis-label{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--akzent-d);margin-top:var(--s3);padding-top:var(--s3);border-top:1px solid rgba(207,232,230,.25)}
+.preis-label + .preis{margin-top:.6rem}
+.angebote .paket .paket-lead + .paket-info{margin-bottom:.2rem}
 .angebote.einzeln{grid-template-columns:minmax(0,620px);justify-content:center;margin-bottom:0}
 #angebot .sek-kopf,#shooting .sek-kopf{margin-inline:auto;text-align:center}
 .preis .preis-zusatz{display:block;line-height:1.45;margin:.2rem 0 .7rem}
@@ -644,9 +651,9 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
   <img src="assets/img/paket-wasser-800.jpg" srcset="assets/img/paket-wasser-400.jpg 400w, assets/img/paket-wasser-800.jpg 800w, assets/img/paket-wasser-1200.jpg 1200w" sizes="(max-width: 900px) 92vw, 40vw" width="1200" height="900" alt="A woman standing in the lake at sunset, arms moving through the water" loading="lazy" decoding="async">
 </picture></figure>
           <h3>The Fluid Self</h3>
+          <p class="paket-eckdaten">3 months · 6 sessions of 90 min · online or in Kriens</p>
           <p class="paket-lead">3 months of diving into your unique currents.</p>
-          <p>A space for those who are new to fluid movement as well as for dancers who want to decondition and tap more freely into their true potential of movement and sensing.</p>
-          <p class="paket-info">6 sessions of 90 minutes over 3 months, online or in the studio in Lucerne</p>
+          <p>For those new to fluid movement, and for dancers who want to decondition and move more freely.</p>
           <p class="paket-info">Including:</p>
           <ul class="paket-liste">
             <li>A Zen Thai Shiatsu Session (in person only)</li>
@@ -656,7 +663,8 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
             <li>Online support in-between sessions</li>
             <li>Integration call after our immersion</li>
           </ul>
-          <p class="preis">Investment in person: 2'300 CHF <span class="preis-zusatz">plus studio rent (approx. 45 CHF per session)</span><br>Investment online: 1'950 CHF<small>Payable in 3 instalments, e.g. 3 × 650 CHF online</small></p>
+          <p class="preis-label">Investment</p>
+          <p class="preis">In person: 2'300 CHF <span class="preis-zusatz">plus studio rent (approx. 45 CHF per session)</span>Online: 1'950 CHF<small>Payable in 3 instalments, e.g. 3 × 650 CHF online</small></p>
           <!-- [KALENDER-LINK: sobald Lucys Buchungsseite steht, hier eintragen] -->
           <a class="btn btn-voll" href="https://cal.com/lucymarlennicholas/30min" target="_blank" rel="noopener noreferrer">Book a free intro call</a>
           <p class="klein">I currently work 1:1 with women.</p>
@@ -699,17 +707,17 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
   <img src="assets/img/shoot-offer-800.jpg" srcset="assets/img/shoot-offer-400.jpg 400w, assets/img/shoot-offer-800.jpg 800w, assets/img/shoot-offer-1200.jpg 1200w" sizes="(max-width: 900px) 92vw, 40vw" width="1200" height="1500" alt="Lucy dancing waist-deep in dark water, one arm raised, black and white" loading="lazy" decoding="async">
 </picture></figure>
           <h3>Fluid Whispers Personal Photo &amp; Video Shoot</h3>
+          <p class="paket-eckdaten">2–3 hours · photo and/or video · a place you love</p>
           <p class="paket-lead">A shoot made for your authenticity, in motion. Without stiff posing or awkward pressure. Capturing real moments of yourself / your art.</p>
           <p class="paket-info">Including:</p>
           <ul class="paket-liste">
-            <li>2-3 hour shoot at a location that you like</li>
-            <li>Photo and/or video, depending on your vision</li>
             <li>Pre-shoot chat to plan your style and ideas</li>
             <li>Gentle guidance, so you feel at ease in front of the camera</li>
             <li>Professional editing of your favorite images and clips</li>
             <li>Private online gallery for easy viewing and download</li>
           </ul>
-          <p class="preis">Investment 600-900 CHF <span class="preis-zusatz">(depending on what you wish, e.g. 20-30 images + 2 Reels)</span></p>
+          <p class="preis-label">Investment</p>
+          <p class="preis">600–900 CHF <span class="preis-zusatz">depending on what you wish, e.g. 20–30 images + 2 Reels</span></p>
           <a class="btn btn-voll" href="https://cal.com/lucymarlennicholas/30min" target="_blank" rel="noopener noreferrer">Book a free intro call</a>
         </aside>
       </div>

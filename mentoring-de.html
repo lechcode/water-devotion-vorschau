@@ -438,6 +438,13 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
 .paket ul.paket-liste li{font-size:.88rem;line-height:1.4;padding:.5rem 0}
 .angebote .paket .klein{margin-top:var(--s2)}
 @media (max-width:700px){.angebote{grid-template-columns:1fr}}
+.paket-eckdaten{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--akzent-d);line-height:1.6;margin:.5rem 0 0}
+.angebote .paket ul.paket-liste{border-top:0;margin-top:.2rem}
+.angebote .paket ul.paket-liste li{border-bottom:0;font-size:.95rem;line-height:1.5;padding:.3rem 0 .3rem 1.4rem;position:relative}
+.angebote .paket ul.paket-liste li::before{content:"";position:absolute;left:.15rem;top:.85em;width:7px;height:7px;border-radius:50%;background:var(--akzent-d);opacity:.75}
+.preis-label{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--akzent-d);margin-top:var(--s3);padding-top:var(--s3);border-top:1px solid rgba(207,232,230,.25)}
+.preis-label + .preis{margin-top:.6rem}
+.angebote .paket .paket-lead + .paket-info{margin-bottom:.2rem}
 .angebote.einzeln{grid-template-columns:minmax(0,620px);justify-content:center;margin-bottom:0}
 #angebot .sek-kopf,#shooting .sek-kopf{margin-inline:auto;text-align:center}
 .preis .preis-zusatz{display:block;line-height:1.45;margin:.2rem 0 .7rem}
@@ -645,9 +652,9 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
   <img src="assets/img/paket-wasser-800.jpg" srcset="assets/img/paket-wasser-400.jpg 400w, assets/img/paket-wasser-800.jpg 800w, assets/img/paket-wasser-1200.jpg 1200w" sizes="(max-width: 900px) 92vw, 40vw" width="1200" height="900" alt="Eine Frau steht bei Sonnenuntergang im See, die Arme bewegen sich durchs Wasser" loading="lazy" decoding="async">
 </picture></figure>
           <h3>The Fluid Self</h3>
+          <p class="paket-eckdaten">3 Monate · 6 Treffen à 90 Min. · online oder in Kriens</p>
           <p class="paket-lead">3 Monate, in denen du in deine ganz eigenen Strömungen eintauchst.</p>
-          <p>Ein Raum für alle, die neu im Fluid Movement sind, und genauso für Tänzerinnen, die Gelerntes loslassen und freier in ihr eigentliches Potenzial von Bewegung und Wahrnehmung eintauchen möchten.</p>
-          <p class="paket-info">6 Treffen à 90 Minuten in 3 Monaten, online oder im Studio in Kriens bei Luzern</p>
+          <p>Für alle, die neu im Fluid Movement sind, und für Tänzerinnen, die Gelerntes loslassen und freier in Bewegung kommen möchten.</p>
           <p class="paket-info">Inklusive:</p>
           <ul class="paket-liste">
             <li>Eine ZenThai-Shiatsu-Session (nur vor Ort)</li>
@@ -657,7 +664,8 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
             <li>Online-Begleitung zwischen den Treffen</li>
             <li>Integrationsgespräch nach unserer Immersion</li>
           </ul>
-          <p class="preis">Investition vor Ort: 2'300 CHF <span class="preis-zusatz">zzgl. Raummiete im Studio (ca. 45 CHF pro Treffen)</span><br>Investition online: 1'950 CHF<small>In 3 Raten zahlbar, z. B. online 3 × 650 CHF</small></p>
+          <p class="preis-label">Investition</p>
+          <p class="preis">Vor Ort: 2'300 CHF <span class="preis-zusatz">zzgl. Raummiete im Studio (ca. 45 CHF pro Treffen)</span>Online: 1'950 CHF<small>In 3 Raten zahlbar, z. B. online 3 × 650 CHF</small></p>
           <!-- [KALENDER-LINK: sobald Lucys Buchungsseite steht, hier eintragen] -->
           <a class="btn btn-voll" href="https://cal.com/lucymarlennicholas/30min" target="_blank" rel="noopener noreferrer">Kostenloses Kennenlernen buchen</a>
           <p class="klein">Das 1:1 begleite ich derzeit mit Frauen.</p>
@@ -700,17 +708,17 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
   <img src="assets/img/shoot-offer-800.jpg" srcset="assets/img/shoot-offer-400.jpg 400w, assets/img/shoot-offer-800.jpg 800w, assets/img/shoot-offer-1200.jpg 1200w" sizes="(max-width: 900px) 92vw, 40vw" width="1200" height="1500" alt="Lucy tanzt hüfttief im dunklen Wasser, ein Arm erhoben, schwarz-weiss" loading="lazy" decoding="async">
 </picture></figure>
           <h3>Fluid Whispers Personal Photo &amp; Video Shoot</h3>
+          <p class="paket-eckdaten">2–3 Stunden · Foto und/oder Video · an einem Ort deiner Wahl</p>
           <p class="paket-lead">Ein Shoot für deine Echtheit, in Bewegung. Ohne steifes Posieren und ohne unangenehmen Druck. Echte Momente von dir und deiner Kunst einfangen.</p>
           <p class="paket-info">Inklusive:</p>
           <ul class="paket-liste">
-            <li>2–3 Stunden Shooting an einem Ort deiner Wahl</li>
-            <li>Foto und/oder Video, ganz nach deiner Vision</li>
             <li>Vorgespräch, um Stil und Ideen zu planen</li>
             <li>Sanfte Anleitung, damit du dich vor der Kamera wohlfühlst</li>
             <li>Professionelle Bearbeitung deiner Lieblingsbilder und -clips</li>
             <li>Private Online-Galerie zum einfachen Ansehen und Herunterladen</li>
           </ul>
-          <p class="preis">Investition 600–900 CHF <span class="preis-zusatz">(je nach deinen Wünschen, z. B. 20–30 Bilder + 2 Reels)</span></p>
+          <p class="preis-label">Investition</p>
+          <p class="preis">600–900 CHF <span class="preis-zusatz">je nach deinen Wünschen, z. B. 20–30 Bilder + 2 Reels</span></p>
           <a class="btn btn-voll" href="https://cal.com/lucymarlennicholas/30min" target="_blank" rel="noopener noreferrer">Kostenloses Kennenlernen buchen</a>
         </aside>
       </div>
