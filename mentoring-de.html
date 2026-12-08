@@ -438,6 +438,10 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
 .paket ul.paket-liste li{font-size:.88rem;line-height:1.4;padding:.5rem 0}
 .angebote .paket .klein{margin-top:var(--s2)}
 @media (max-width:700px){.angebote{grid-template-columns:1fr}}
+.angebote.einzeln{grid-template-columns:minmax(0,620px);justify-content:center;margin-bottom:0}
+#angebot .sek-kopf,#shooting .sek-kopf{margin-inline:auto;text-align:center}
+.preis .preis-zusatz{display:block;line-height:1.45;margin:.2rem 0 .7rem}
+@media(max-width:1100px) and (min-width:601px){.station:last-child{grid-column:1/-1}}
 .vielleicht-block{max-width:62ch;margin:0 auto;text-align:center}
 #vielleicht{background:#14282a;text-align:center}
 #vielleicht::after{background:linear-gradient(rgba(20,40,42,.5),rgba(20,40,42,.62))}
@@ -528,7 +532,7 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
     <div class="e-hero-text">
       <p class="eyebrow">The Fluid Self · 1:1-Begleitung</p>
       <h1>Eine Hingabe an deinen <em>inneren Fluss</em></h1>
-      <p class="lead">Und an die Kraft, die dich bewegt. Entdecke das Mentoring &amp; Fluid Whispers.</p>
+      <p class="lead">Und an die Kraft, die dich bewegt. Ein 1:1-Raum für Frauen, die langsamer und weicher werden und sich wieder zuhause in ihrem Körper fühlen möchten.</p>
       <div class="hero-cta">
         <a class="btn btn-voll" href="https://cal.com/lucymarlennicholas/30min" target="_blank" rel="noopener noreferrer">Kostenloses Kennenlernen buchen</a>
         <a class="btn btn-line" href="#video">Zum Video</a>
@@ -554,61 +558,6 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
         <p>Ich lade dich ein auf eine Reise nach innen. Zu Schichten, denen du jeden Tag begegnest, die du aber nie wirklich berühren konntest. Ein Raum zum Langsamwerden – um auf deinen Körper zu hören, auf deinen Atem und auf das, was sich durch dich bewegen möchte.</p>
         <p>Ausdruck braucht Mut und Geduld. Darum arbeiten wir mit sanften, intuitiven Methoden, ganz auf dich und deinen Körper abgestimmt. Der Leistungsdruck darf gehen. Dein Tanz wird weicher, runder, echter. Und langsam entfaltet sich ein tiefes Vertrauen in deinen inneren Fluss und in das Geheimnisvolle, das in dir lebt.</p>
         <p class="braver-satz">Du wirst mutiger darin, dich zu zeigen, in deinem Tanz und in deinem Alltag.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 11 · Das Angebot -->
-  <section class="aqua-hell" id="angebot">
-    <div class="wrap">
-      <div class="sek-kopf reveal">
-        <h2>Working together</h2>
-      </div>
-      <div class="angebote">
-        <aside class="paket reveal" aria-label="The Fluid Self auf einen Blick">
-          <figure><picture>
-  <source type="image/avif" srcset="assets/img/paket-wasser-400.avif 400w, assets/img/paket-wasser-800.avif 800w, assets/img/paket-wasser-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 40vw">
-  <source type="image/webp" srcset="assets/img/paket-wasser-400.webp 400w, assets/img/paket-wasser-800.webp 800w, assets/img/paket-wasser-1200.webp 1200w" sizes="(max-width: 900px) 92vw, 40vw">
-  <img src="assets/img/paket-wasser-800.jpg" srcset="assets/img/paket-wasser-400.jpg 400w, assets/img/paket-wasser-800.jpg 800w, assets/img/paket-wasser-1200.jpg 1200w" sizes="(max-width: 900px) 92vw, 40vw" width="1200" height="900" alt="Eine Frau steht bei Sonnenuntergang im See, die Arme bewegen sich durchs Wasser" loading="lazy" decoding="async">
-</picture></figure>
-          <h3>The Fluid Self</h3>
-          <p class="paket-lead">3 Monate, in denen du in deine ganz eigenen Strömungen eintauchst.</p>
-          <p>Ein Raum für alle, die neu im Fluid Movement sind, und genauso für Tänzerinnen, die Gelerntes loslassen und freier in ihr eigentliches Potenzial von Bewegung und Wahrnehmung eintauchen möchten.</p>
-          <p class="paket-info">6 Treffen à 90 Minuten in 3 Monaten, online oder im Studio in Kriens bei Luzern</p>
-          <p class="paket-info">Inklusive:</p>
-          <ul class="paket-liste">
-            <li>Eine ZenThai-Shiatsu-Session (nur vor Ort)</li>
-            <li>Zugang zum Online-Kurs „First steps into Fluidity“ und zu den Tanz-Playlisten</li>
-            <li>Entwicklung einer persönlichen Tanzroutine</li>
-            <li>Praktiken, um das Nervensystem zu beruhigen und Intentionen neu auszurichten</li>
-            <li>Online-Begleitung zwischen den Treffen</li>
-            <li>Integrationsgespräch nach unserer Immersion</li>
-          </ul>
-          <p class="preis">Investition vor Ort: 2'300 CHF <span class="preis-zusatz">(exkl. Raummiete)</span><br>Investition online: 1'999 CHF<small>Ratenzahlung möglich</small></p>
-          <!-- [KALENDER-LINK: sobald Lucys Buchungsseite steht, hier eintragen] -->
-          <a class="btn btn-voll" href="https://cal.com/lucymarlennicholas/30min" target="_blank" rel="noopener noreferrer">Kostenloses Kennenlernen buchen</a>
-          <p class="klein">Das 1:1 begleite ich derzeit mit Frauen.</p>
-        </aside>
-        <aside class="paket reveal" aria-label="Shoot-Angebot">
-          <figure><picture>
-  <source type="image/avif" srcset="assets/img/shoot-offer-400.avif 400w, assets/img/shoot-offer-800.avif 800w, assets/img/shoot-offer-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 40vw">
-  <source type="image/webp" srcset="assets/img/shoot-offer-400.webp 400w, assets/img/shoot-offer-800.webp 800w, assets/img/shoot-offer-1200.webp 1200w" sizes="(max-width: 900px) 92vw, 40vw">
-  <img src="assets/img/shoot-offer-800.jpg" srcset="assets/img/shoot-offer-400.jpg 400w, assets/img/shoot-offer-800.jpg 800w, assets/img/shoot-offer-1200.jpg 1200w" sizes="(max-width: 900px) 92vw, 40vw" width="1200" height="1500" alt="Lucy tanzt hüfttief im dunklen Wasser, ein Arm erhoben, schwarz-weiss" loading="lazy" decoding="async">
-</picture></figure>
-          <h3>Fluid Whispers Personal Photo &amp; Video Shoot</h3>
-          <p class="paket-lead">Ein Shoot für deine Echtheit, in Bewegung. Ohne steifes Posieren und ohne unangenehmen Druck. Echte Momente von dir und deiner Kunst einfangen.</p>
-          <p class="paket-info">Including:</p>
-          <ul class="paket-liste">
-            <li>2–3 Stunden Shooting an einem Ort deiner Wahl</li>
-            <li>Foto und/oder Video, ganz nach deiner Vision</li>
-            <li>Vorgespräch, um Stil und Ideen zu planen</li>
-            <li>Sanfte Anleitung, damit du dich vor der Kamera wohlfühlst</li>
-            <li>Professionelle Bearbeitung deiner Lieblingsbilder und -clips</li>
-            <li>Private Online-Galerie zum einfachen Ansehen und Herunterladen</li>
-          </ul>
-          <p class="preis">Investition 600–900 CHF <span class="preis-zusatz">(je nach deinen Wünschen, z. B. 20–30 Bilder + 2 Reels)</span></p>
-          <a class="btn btn-voll" href="https://cal.com/lucymarlennicholas/30min" target="_blank" rel="noopener noreferrer">Kostenloses Kennenlernen buchen</a>
-        </aside>
       </div>
     </div>
   </section>
@@ -664,8 +613,58 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
     </div>
   </section>
 
+  <!-- 13 · Stimmen -->
+  <section id="stimmen">
+    <div class="wrap">
+      <div class="sek-kopf reveal">
+        <p class="eyebrow">Stimmen</p>
+        <h2>Stimmen, die <em>berühren</em></h2>
+      </div>
+      <div class="slider reveal" aria-label="Stimmen">
+        <div class="slider-spur" tabindex="0">
+          <div class="stimme"><p>&bdquo;Ich bin so dankbar für die 1:1-Arbeit mit Lucy! Ihr sanfter Zugang hat mir geholfen, zurück in meinen Körper zu kommen und langsam den Weg der Welle zu finden. Den Kopf loszulassen. Den Rissen in Teilen des Körpers zuzuhören, die eine Weile geschlafen hatten. Frust und Bewertung loszulassen, wenn sie auftauchten. Es ist eine Praxis. Eine liebevolle. Nach innen gehen, loslassen, werden.&ldquo;</p><footer>Virginie · 1:1-Begleitung</footer></div>
+          <div class="stimme"><p>&bdquo;Ganz raus aus der Komfortzone bin ich drei Monate lang in das Fluid Self Dance Mentoring eingetaucht. Drei Monate Tiefe, Berührung, Erforschen, Weiten, Integrieren und Ich-selbst-Werden. Schritt für Schritt. Drei Monate, in denen ich sanft meine Grenzen verschoben, meine Grenzen getroffen &amp; meine Neugier gekitzelt habe. Das war erst der Anfang.&ldquo;</p><footer>Kathi · 1:1-Begleitung</footer></div>
+          <div class="stimme"><p>&bdquo;Die Water-Devotion-Journey hat mich mit Teilen meines Körpers verbunden, die ich vorher nie bewusst gespürt hatte. Ich habe mich von meiner Seele führen lassen und so getanzt, wie es sich für meinen Körper richtig und gut angefühlt hat.&ldquo;</p><footer>Leonora · 1:1-Begleitung &amp; Dance Journey</footer></div>
+        </div>
+        <div class="slider-knoepfe"><button type="button" data-richtung="-1" aria-label="Vorherige Stimme">←</button><button type="button" data-richtung="1" aria-label="Nächste Stimme">→</button></div>
+      </div>
+    </div>
+  </section>
 
-
+  <!-- 11 · Das Angebot -->
+  <section class="aqua-hell" id="angebot">
+    <div class="wrap">
+      <div class="sek-kopf reveal">
+        <h2>Working together</h2>
+      </div>
+      <div class="angebote einzeln">
+        <aside class="paket reveal" aria-label="The Fluid Self auf einen Blick">
+          <figure><picture>
+  <source type="image/avif" srcset="assets/img/paket-wasser-400.avif 400w, assets/img/paket-wasser-800.avif 800w, assets/img/paket-wasser-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 40vw">
+  <source type="image/webp" srcset="assets/img/paket-wasser-400.webp 400w, assets/img/paket-wasser-800.webp 800w, assets/img/paket-wasser-1200.webp 1200w" sizes="(max-width: 900px) 92vw, 40vw">
+  <img src="assets/img/paket-wasser-800.jpg" srcset="assets/img/paket-wasser-400.jpg 400w, assets/img/paket-wasser-800.jpg 800w, assets/img/paket-wasser-1200.jpg 1200w" sizes="(max-width: 900px) 92vw, 40vw" width="1200" height="900" alt="Eine Frau steht bei Sonnenuntergang im See, die Arme bewegen sich durchs Wasser" loading="lazy" decoding="async">
+</picture></figure>
+          <h3>The Fluid Self</h3>
+          <p class="paket-lead">3 Monate, in denen du in deine ganz eigenen Strömungen eintauchst.</p>
+          <p>Ein Raum für alle, die neu im Fluid Movement sind, und genauso für Tänzerinnen, die Gelerntes loslassen und freier in ihr eigentliches Potenzial von Bewegung und Wahrnehmung eintauchen möchten.</p>
+          <p class="paket-info">6 Treffen à 90 Minuten in 3 Monaten, online oder im Studio in Kriens bei Luzern</p>
+          <p class="paket-info">Inklusive:</p>
+          <ul class="paket-liste">
+            <li>Eine ZenThai-Shiatsu-Session (nur vor Ort)</li>
+            <li>Zugang zum Online-Kurs „First steps into Fluidity“ und zu den Tanz-Playlisten</li>
+            <li>Entwicklung einer persönlichen Tanzroutine</li>
+            <li>Praktiken, um das Nervensystem zu beruhigen und Intentionen neu auszurichten</li>
+            <li>Online-Begleitung zwischen den Treffen</li>
+            <li>Integrationsgespräch nach unserer Immersion</li>
+          </ul>
+          <p class="preis">Investition vor Ort: 2'300 CHF <span class="preis-zusatz">zzgl. Raummiete im Studio (ca. 45 CHF pro Treffen)</span><br>Investition online: 1'950 CHF<small>In 3 Raten zahlbar, z. B. online 3 × 650 CHF</small></p>
+          <!-- [KALENDER-LINK: sobald Lucys Buchungsseite steht, hier eintragen] -->
+          <a class="btn btn-voll" href="https://cal.com/lucymarlennicholas/30min" target="_blank" rel="noopener noreferrer">Kostenloses Kennenlernen buchen</a>
+          <p class="klein">Das 1:1 begleite ich derzeit mit Frauen.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
 
   <!-- 12 · FAQ -->
   <section id="faq">
@@ -677,34 +676,46 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
       <div class="faq reveal">
         <details><summary>Brauche ich Tanzerfahrung?</summary><p>Nein, es ist offen für alle Levels. Mit Tanzerfahrung bist du genauso willkommen. Die Arbeit ist experimentell und öffnet Bereiche, die du vielleicht noch nie erfahren hast.</p></details>
         <details><summary>Wie ist das mit Berührung?</summary><p>Wir gehen ganz langsam ran, ohne Forcieren, je nachdem, wonach dein Körper sich sehnt. Du sagst, was stimmt und wo du nicht berührt werden möchtest. Meist ist es sehr sanft, bis hin dazu, dass du dein ganzes Gewicht abgibst, wenn und wann du das möchtest. Im ersten Treffen wird nichts von dir erwartet.</p></details>
-        <details><summary>Online oder vor Ort?</summary><p>Beides. Im Studio in Kriens (zuzüglich CHF 45 Raummiete pro Treffen) oder online. Online arbeiten wir mit Bewegung, Atem und meiner Stimme; Berührung gibt es im Studio.</p></details>
+        <details><summary>Online oder vor Ort?</summary><p>Beides. Im Studio in Kriens (zuzüglich ca. CHF 45 Raummiete pro Treffen) oder online. Online arbeiten wir mit Bewegung, Atem und meiner Stimme; Berührung gibt es im Studio.</p></details>
         <!-- [KLÄREN: Dauer des Kennenlernens] -->
         <details><summary>Was passiert im Kennenlernen?</summary><p>Ein kostenloser Video-Call von 30 Minuten, den du direkt in meinem Kalender buchst. Wir sprechen über deine Wünsche, wonach sich dein Körper sehnt und welche Themen gerade dran sind. Und wir spüren, ob es zwischen uns stimmt und in welchem Rahmen.</p></details>
-        <details><summary>Kann ich in Raten zahlen?</summary><p>Ja, in 3 Raten.</p></details>
+        <details><summary>Kann ich in Raten zahlen?</summary><p>Ja, in 3 Raten. Online sind das zum Beispiel 3 × 650 CHF.</p></details>
         <details><summary>Auf Deutsch oder Englisch?</summary><p>Ich spreche beides. Welche Sprache für dich passt, klären wir im Kennenlernen.</p></details>
       </div>
     </div>
   </section>
 
-
-  <!-- 13 · Stimmen -->
-  <section class="aqua-hell">
+  <!-- 13b · Fluid Whispers Shooting (eigener Abschnitt, unten) -->
+  <section class="aqua-hell" id="shooting">
     <div class="wrap">
       <div class="sek-kopf reveal">
-        <p class="eyebrow">Stimmen</p>
-        <h2>Stimmen, die <em>berühren</em></h2>
+        <p class="eyebrow">Auch bei mir</p>
+        <h2>Gesehen werden, <em>in Bewegung</em></h2>
       </div>
-      <div class="slider reveal" aria-label="Stimmen">
-        <div class="slider-spur" tabindex="0">
-          <div class="stimme" style="background:var(--papier)"><p>&bdquo;Ich bin so dankbar für die 1:1-Arbeit mit Lucy! Ihr sanfter Zugang hat mir geholfen, zurück in meinen Körper zu kommen und langsam den Weg der Welle zu finden. Den Kopf loszulassen. Den Rissen in Teilen des Körpers zuzuhören, die eine Weile geschlafen hatten. Frust und Bewertung loszulassen, wenn sie auftauchten. Es ist eine Praxis. Eine liebevolle. Nach innen gehen, loslassen, werden.&ldquo;</p><footer>Virginie · 1:1-Begleitung</footer></div>
-          <div class="stimme" style="background:var(--papier)"><p>&bdquo;Ganz raus aus der Komfortzone bin ich drei Monate lang in das Fluid Self Dance Mentoring eingetaucht. Drei Monate Tiefe, Berührung, Erforschen, Weiten, Integrieren und Ich-selbst-Werden. Schritt für Schritt. Drei Monate, in denen ich sanft meine Grenzen verschoben, meine Grenzen getroffen &amp; meine Neugier gekitzelt habe. Das war erst der Anfang.&ldquo;</p><footer>Kathi · 1:1-Begleitung</footer></div>
-          <div class="stimme" style="background:var(--papier)"><p>&bdquo;Die Water-Devotion-Journey hat mich mit Teilen meines Körpers verbunden, die ich vorher nie bewusst gespürt hatte. Ich habe mich von meiner Seele führen lassen und so getanzt, wie es sich für meinen Körper richtig und gut angefühlt hat.&ldquo;</p><footer>Leonora · 1:1-Begleitung &amp; Dance Journey</footer></div>
-        </div>
-        <div class="slider-knoepfe"><button type="button" data-richtung="-1" aria-label="Vorherige Stimme">←</button><button type="button" data-richtung="1" aria-label="Nächste Stimme">→</button></div>
+      <div class="angebote einzeln">
+        <aside class="paket reveal" aria-label="Shoot-Angebot">
+          <figure><picture>
+  <source type="image/avif" srcset="assets/img/shoot-offer-400.avif 400w, assets/img/shoot-offer-800.avif 800w, assets/img/shoot-offer-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 40vw">
+  <source type="image/webp" srcset="assets/img/shoot-offer-400.webp 400w, assets/img/shoot-offer-800.webp 800w, assets/img/shoot-offer-1200.webp 1200w" sizes="(max-width: 900px) 92vw, 40vw">
+  <img src="assets/img/shoot-offer-800.jpg" srcset="assets/img/shoot-offer-400.jpg 400w, assets/img/shoot-offer-800.jpg 800w, assets/img/shoot-offer-1200.jpg 1200w" sizes="(max-width: 900px) 92vw, 40vw" width="1200" height="1500" alt="Lucy tanzt hüfttief im dunklen Wasser, ein Arm erhoben, schwarz-weiss" loading="lazy" decoding="async">
+</picture></figure>
+          <h3>Fluid Whispers Personal Photo &amp; Video Shoot</h3>
+          <p class="paket-lead">Ein Shoot für deine Echtheit, in Bewegung. Ohne steifes Posieren und ohne unangenehmen Druck. Echte Momente von dir und deiner Kunst einfangen.</p>
+          <p class="paket-info">Inklusive:</p>
+          <ul class="paket-liste">
+            <li>2–3 Stunden Shooting an einem Ort deiner Wahl</li>
+            <li>Foto und/oder Video, ganz nach deiner Vision</li>
+            <li>Vorgespräch, um Stil und Ideen zu planen</li>
+            <li>Sanfte Anleitung, damit du dich vor der Kamera wohlfühlst</li>
+            <li>Professionelle Bearbeitung deiner Lieblingsbilder und -clips</li>
+            <li>Private Online-Galerie zum einfachen Ansehen und Herunterladen</li>
+          </ul>
+          <p class="preis">Investition 600–900 CHF <span class="preis-zusatz">(je nach deinen Wünschen, z. B. 20–30 Bilder + 2 Reels)</span></p>
+          <a class="btn btn-voll" href="https://cal.com/lucymarlennicholas/30min" target="_blank" rel="noopener noreferrer">Kostenloses Kennenlernen buchen</a>
+        </aside>
       </div>
     </div>
   </section>
-
 
   <!-- 14 · Abschluss -->
   <section class="zitat abschluss">
