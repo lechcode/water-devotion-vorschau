@@ -328,6 +328,11 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
 .behandlung .dauer{font-family:var(--serif);font-size:var(--fs-3);line-height:1}
 .behandlung .preis-zeile{font-weight:500;color:var(--akzent);letter-spacing:.06em}
 .behandlung ul{list-style:none;flex:1;display:flex;flex-direction:column;gap:.55rem}
+.gutschein{margin-top:var(--s4);background:var(--papier);border-radius:var(--radius);padding:var(--s3) clamp(1.5rem,4vw,3rem);display:flex;align-items:center;justify-content:space-between;gap:var(--s3);flex-wrap:wrap;box-shadow:0 6px 30px rgba(30,50,52,.08)}
+.gutschein .eyebrow{color:var(--akzent);margin-bottom:.4rem}
+.gutschein h3{font-size:var(--fs-2)}
+.gutschein h3 em{color:var(--akzent)}
+.gutschein p.gutschein-text{max-width:54ch;margin-top:.4rem}
 .behandlung li{padding-left:1.3rem;position:relative}
 .behandlung li::before{content:"";position:absolute;left:0;top:.62em;width:14px;height:6px;border-radius:99px;background:var(--akzent);opacity:.45}
 @media (max-width: 900px){.behandlungen{grid-template-columns:1fr}}
@@ -498,6 +503,14 @@ h1 em,h2 em,.em,.about-text .gruss,.zitat blockquote{font-style:normal}
         </article>
       </div>
       <p class="kleingedruckt reveal">Booking opens WhatsApp. You can also simply <a href="mailto:lucy@thewaterdevotion.com?subject=ZenThai%20Shiatsu">write an email</a>. I offer student discounts and special rates for people who can't afford the full price at the moment, feel free to reach out.</p>
+      <div class="gutschein reveal" id="vouchers">
+        <div>
+          <p class="eyebrow">Gift vouchers</p>
+          <h3>Give the gift of <em>calm</em></h3>
+          <p class="gutschein-text">A treatment or a voucher worth CHF 50, 75 or 100. Sent as a beautiful PDF, valid for 2 years.</p>
+        </div>
+        <a class="btn btn-tinte" href="https://wa.me/41788636585?text=I%20would%20like%20to%20gift%20a%20ZenThai%20Shiatsu%20voucher.%20" target="_blank" rel="noopener noreferrer">Gift a voucher</a>
+      </div>
     </div>
   </section>
 
