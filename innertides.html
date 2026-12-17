@@ -104,8 +104,16 @@ section{padding:var(--s6) 0}
 .subhero h1{font-size:var(--fs-4);text-wrap:balance}
 .subhero h1 em{color:var(--akzent-d)}
 .subhero .lead{font-size:var(--fs-2);margin-top:var(--s3);max-width:46ch;color:var(--aqua-hell)}
-.subhero-fakten{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .9rem;margin-top:var(--s3);font-size:var(--fs-0);letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--akzent-d)}
-.subhero-fakten span+span::before{content:"·";margin-right:.9rem;opacity:.7}
+.subhero-fakten{list-style:none;display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:1rem 0;margin-top:var(--s3)}
+.subhero-fakten li{display:flex;flex-direction:column;gap:.15rem;padding:0 clamp(1rem,2.5vw,1.8rem);border-left:1px solid rgba(207,232,230,.3)}
+.subhero-fakten li:first-child{padding-left:0;border-left:0}
+.subhero-fakten strong{font-family:var(--serif);font-weight:400;font-size:var(--fs-2);line-height:1.15;color:#fff}
+.subhero-fakten span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--akzent-d)}
+@media (max-width:600px){
+  .subhero-fakten{grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid rgba(207,232,230,.3)}
+  .subhero-fakten li,.subhero-fakten li:first-child{padding:.9rem 0;border-left:0;border-top:1px solid rgba(207,232,230,.3)}
+  .subhero-fakten li:nth-child(even){padding-left:1.2rem;border-left:1px solid rgba(207,232,230,.3)}
+}
 .textlink{color:var(--akzent-d);font-weight:500;text-underline-offset:.3em}
 .textlink:hover{color:#fff}
 .subhero-cta{margin-top:var(--s3);display:flex;flex-wrap:wrap;align-items:center;gap:.9rem}
@@ -233,9 +241,12 @@ section{padding:var(--s6) 0}
         <p class="eyebrow">Dance journeys · live in Lucerne</p>
         <h1>The Inner <em>Tides</em></h1>
         <p class="lead">A dance journey through the season of water.</p>
-        <div class="subhero-fakten">
-          <span>2 classes</span><span>8 weeks</span><span>from January 2027</span><span>Tanzlaboor Luzern</span>
-        </div>
+        <ul class="subhero-fakten" aria-label="At a glance">
+          <li><strong>2 classes</strong><span>a week</span></li>
+          <li><strong>8 weeks</strong><span>Wed &amp; Thu</span></li>
+          <li><strong>January</strong><span>start 2027</span></li>
+          <li><strong>Luzern</strong><span>Tanzlaboor</span></li>
+        </ul>
         <div class="subhero-cta">
           <a class="btn btn-voll" href="#booking">Book your place</a>
           <a class="textlink" href="#classes">See the classes</a>
